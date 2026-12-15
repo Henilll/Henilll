@@ -1,0 +1,124 @@
+{
+  "about": "BE Computer Engineering graduate, LJ University. Ex Junior Python Developer at X-Byte, where I built data pipelines over 13M+ records. Founder of Ragora AI, an embeddable RAG chatbot live on real websites.",
+  "accent": "#34d399",
+  "chips": [
+    "Ragora AI - 250+ users",
+    "13M+ records",
+    "7B fine-tuned"
+  ],
+  "headlines": [
+    "I build RAG systems that answer from real documents.",
+    "Multi-agent workflows with guardrails and human approval.",
+    "Deployment is where it counts - I ship to real users."
+  ],
+  "label": "AHMEDABAD, INDIA - OPEN TO AI ENGINEER ROLES",
+  "links": [
+    {
+      "handle": "henil-portfolio",
+      "label": "Portfolio",
+      "url": "https://henil-portfolio.netlify.app/"
+    },
+    {
+      "handle": "henil-bhavsar",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/henil-bhavsar-18b45b311/"
+    },
+    {
+      "handle": "Henil_164",
+      "label": "LeetCode",
+      "url": "https://leetcode.com/u/Henil_164/"
+    },
+    {
+      "handle": "henil164",
+      "label": "HuggingFace",
+      "url": "https://huggingface.co/henil164"
+    },
+    {
+      "handle": "@_henil_.04",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/_henil_.04/"
+    },
+    {
+      "handle": "say hello",
+      "label": "Email",
+      "url": "mailto:henilbhavsar164@gmail.com"
+    }
+  ],
+  "name": "Henil Bhavsar",
+  "now": "Now: scaling Ragora AI and building agentic AI systems.",
+  "projects": [
+    {
+      "description": "Embeddable RAG chatbot trained on your documents, live in under 3 minutes. 250+ live users.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "repo": "ragora-ai",
+      "tags": [
+        "RAG",
+        "FastAPI",
+        "Vector DB"
+      ],
+      "title": "Ragora AI",
+      "url": "https://github.com/Henilll/ragora-ai"
+    },
+    {
+      "description": "Multi-agent travel planner with MCP tools, input guardrails and human-in-the-loop approval.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "repo": "TripMate",
+      "tags": [
+        "LangGraph",
+        "MCP",
+        "HITL"
+      ],
+      "title": "TripMate",
+      "url": "https://github.com/Henilll/TripMate"
+    },
+    {
+      "description": "Ask your data in plain English. Multi-agent SQL and ETL analytics with safety checks.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "repo": "DataSage",
+      "tags": [
+        "LangGraph",
+        "PostgreSQL",
+        "FastAPI"
+      ],
+      "title": "DataSage",
+      "url": "https://github.com/Henilll/DataSage"
+    },
+    {
+      "description": "Chat with any PDF. RAG retrieval with grounded answers in a clean chat interface.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "repo": "DocMind",
+      "tags": [
+        "RAG",
+        "LangChain",
+        "Streamlit"
+      ],
+      "title": "DocMind",
+      "url": "https://github.com/Henilll/DocMind"
+    }
+  ],
+  "roles": [
+    "AI Engineer - RAG and Agents",
+    "Founder, Ragora AI - 250+ live users",
+    "LangGraph - MCP - FastAPI",
+    "I ship production AI systems"
+  ],
+  "tools": [
+    "Python",
+    "PyTorch",
+    "LangChain",
+    "LangGraph",
+    "MCP",
+    "FastAPI",
+    "HuggingFace",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "Docker",
+    "AWS"
+  ],
+  "username": "Henilll"
+}
